@@ -1,0 +1,174 @@
+{
+  "i18n": true,
+  "type": "panel",
+  "items": {
+    "_logo": {
+      "type": "staticImage",
+      "src": "ham-wemo.png",
+      "style": {
+        "maxWidth": 100,
+        "height": "auto"
+      },
+      "newLine": true,
+      "xs": 12,
+      "sm": 12,
+      "md": 12,
+      "lg": 12,
+      "xl": 12
+    },
+    "wrapperConfig.platforms.0.mode": {
+      "newLine": true,
+      "type": "select",
+      "label": "mode",
+      "options": [
+        {
+          "label": "mode auto",
+          "value": "auto"
+        },
+        {
+          "label": "mode semi",
+          "value": "semi"
+        },
+        {
+          "label": "mode manual",
+          "value": "manual"
+        }
+      ],
+      "default": "auto",
+      "xs": 12,
+      "sm": 12,
+      "md": 6,
+      "lg": 4,
+      "xl": 4
+    },
+    "wrapperConfig.platforms.0.discoveryInterval": {
+      "newLine": true,
+      "type": "number",
+      "label": "discoveryInterval",
+      "min": 15,
+      "default": 30,
+      "xs": 12,
+      "sm": 12,
+      "md": 6,
+      "lg": 4,
+      "xl": 4
+    },
+    "wrapperConfig.platforms.0.pollingInterval": {
+      "type": "number",
+      "label": "pollingInterval",
+      "min": 15,
+      "default": 30,
+      "xs": 12,
+      "sm": 12,
+      "md": 6,
+      "lg": 4,
+      "xl": 4
+    },
+    "wrapperConfig.platforms.0.wemoClient.listen_interface": {
+      "newLine": true,
+      "type": "text",
+      "label": "listen_interface",
+      "help": "listen_interface help",
+      "xs": 12,
+      "sm": 12,
+      "md": 6,
+      "lg": 4,
+      "xl": 4
+    },
+    "wrapperConfig.platforms.0.wemoClient.port": {
+      "type": "number",
+      "label": "port",
+      "help": "port help",
+      "min": 0,
+      "max": 65535,
+      "default": 0,
+      "xs": 12,
+      "sm": 12,
+      "md": 6,
+      "lg": 4,
+      "xl": 4
+    },
+    "wrapperConfig.platforms.0.disableUPNP": {
+      "newLine": true,
+      "type": "checkbox",
+      "label": "disableUPNP",
+      "default": false,
+      "xs": 12,
+      "sm": 12,
+      "md": 12,
+      "lg": 12,
+      "xl": 12
+    },
+    "wrapperConfig.platforms.0.hideConnectionErrors": {
+      "newLine": true,
+      "type": "checkbox",
+      "label": "hideConnectionErrors",
+      "default": false,
+      "xs": 12,
+      "sm": 12,
+      "md": 12,
+      "lg": 12,
+      "xl": 12
+    },
+    "_devices": {
+      "newLine": true,
+      "type": "header",
+      "text": "devices",
+      "size": 4,
+      "xs": 12,
+      "sm": 12,
+      "md": 12,
+      "lg": 12,
+      "xl": 12
+    },
+    "_devicesHelp": {
+      "newLine": true,
+      "type": "staticText",
+      "text": "devices help",
+      "xs": 12,
+      "sm": 12,
+      "md": 12,
+      "lg": 12,
+      "xl": 12
+    },
+    "wrapperConfig.platforms.0.wemoOthers": {
+      "newLine": true,
+      "type": "table",
+      "xs": 12,
+      "sm": 12,
+      "md": 12,
+      "lg": 12,
+      "xl": 12,
+      "items": [
+        {
+          "type": "text",
+          "attr": "serialNumber",
+          "title": "serialNumber",
+          "width": "30%",
+          "default": ""
+        },
+        {
+          "type": "text",
+          "attr": "label",
+          "title": "label",
+          "width": "30%",
+          "default": ""
+        },
+        {
+          "type": "text",
+          "attr": "manualIP",
+          "title": "manualIP",
+          "width": "30%",
+          "default": ""
+        },
+        {
+          "type": "checkbox",
+          "attr": "ignoreDevice",
+          "title": "ignoreDevice",
+          "width": "10%",
+          "default": false
+        }
+      ]
+    }
+  }
+}

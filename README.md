@@ -13,12 +13,21 @@
 ## Description
 This adapter is based on homebridge-wemo plugin.
 
-Read more about it here https://www.npmjs.com/package/homebridge-wemo
+Read more about it here https://www.npmjs.com/package/@homebridge-plugins/homebridge-wemo
+
+<!--
+	Placeholder for the next version (at the beginning of the line):
+	### **WORK IN PROGRESS**
+-->
 
 ## Changelog
 
 ### **WORK IN PROGRESS**
-- (ioBroker-Bot) Adapter requires js-controller >= 6.0.11 now.
+- (@Apollon77) BREAKING: Node.js 22 (>= 22.20), 24 or 26 is required, also js-controller >= 6.0.11 and Admin >= 7.6.17
+- (@Apollon77) BREAKING: Homebridge 2 (adapter ham 6) and homebridge-wemo 7 are used. The plugin has the new npm name @homebridge-plugins/homebridge-wemo.
+- (@Apollon77) The settings dialog uses JsonConfig and shows the settings that the plugin supports. Settings for motion timeout, discovery, manual and ignored devices had no effect since version 3.0.0. Please enter such devices again in the new table, the serial number is required.
+- (@Apollon77) Fixed: new instances work on systems without the network interface `wlan0`
+- (@Apollon77) Added the Ukrainian translation
 
 ### 3.0.2 (2022-09-15)
 * (Apollon77) update to latest ham version

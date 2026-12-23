@@ -15,19 +15,19 @@
     }
   ],
   "dependencies": {
-    "iobroker.ham": "^5.3.1",
-    "homebridge-wemo": "^5.0.5",
-    "@iobroker/adapter-core": "^2.6.8"
+    "@iobroker/adapter-core": "^3.4.3",
+    "@homebridge-plugins/homebridge-wemo": "^7.7.7",
+    "iobroker.ham": "^6.0.1"
   },
   "description": "Wemo adapter for iobroker based on homebridge",
   "devDependencies": {
-    "@alcalzone/release-script": "^3.5.9",
-    "@alcalzone/release-script-plugin-iobroker": "^3.5.9",
-    "@alcalzone/release-script-plugin-license": "^3.5.9",
-    "@iobroker/adapter-dev": "^1.2.0",
-    "chai": "^4.3.7",
-    "mocha": "^10.2.0",
-    "request": "^2.88.2"
+    "@alcalzone/release-script": "^5.2.1",
+    "@alcalzone/release-script-plugin-iobroker": "^5.2.0",
+    "@alcalzone/release-script-plugin-license": "^5.2.2",
+    "@iobroker/adapter-dev": "^2.0.0",
+    "@iobroker/dev-server": "^0.9.2",
+    "@iobroker/eslint-config": "^2.3.4",
+    "@iobroker/testing": "^6.3.6"
   },
   "homepage": "https://github.com/ioBroker/ioBroker.ham-wemo",
   "keywords": [
@@ -38,17 +38,32 @@
   ],
   "license": "MIT",
   "main": "main.js",
-  "readmeFilename": "README.md",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ioBroker/ioBroker.ham-wemo.git"
   },
   "engines": {
-    "node": "^14.19.3 || ^16.15.1"
+    "node": ">=22.20.0"
   },
   "scripts": {
-    "test": "node node_modules/mocha/bin/mocha --exit",
-    "release": "release-script",
-    "translate": "translate-adapter"
-  }
+    "lint": "eslint -c eslint.config.mjs .",
+    "test:package": "mocha test/packageFiles --exit",
+    "test:integration": "mocha test/integrationAdapter --exit",
+    "test": "npm run test:package",
+    "translate": "translate-adapter",
+    "release": "release-script --noPush -y",
+    "release-patch": "release-script patch --yes",
+    "release-minor": "release-script minor --yes",
+    "release-major": "release-script major --yes",
+    "dev-server": "dev-server",
+    "dev:setup": "dev-server setup",
+    "dev:run": "dev-server run",
+    "dev:upload": "dev-server upload"
+  },
+  "files": [
+    "admin/",
+    "io-package.json",
+    "LICENSE",
+    "main.js"
+  ]
 }

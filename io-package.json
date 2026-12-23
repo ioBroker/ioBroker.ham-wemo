@@ -98,7 +98,8 @@
       "it": "Belkin Wemo plugin",
       "es": "Belkin Wemo plugin",
       "pl": "Wtyczka Belkin Wemo",
-      "zh-cn": "贝尔金 Wemo 插件"
+      "zh-cn": "贝尔金 Wemo 插件",
+      "uk": "Плагін Belkin Wemo"
     },
     "desc": {
       "en": "ioBroker Homebridge Adapter Belkin Wemo",
@@ -110,7 +111,8 @@
       "it": "Adattatore Homebridge ioBroker Belkin Wemo",
       "es": "Adaptador Homebridge ioBroker Belkin Wemo",
       "pl": "ioBroker Homebridge Adapter Belkin Wemo",
-      "zh-cn": "ioBroker Homebridge 适配器 Belkin Wemo"
+      "zh-cn": "ioBroker Homebridge 适配器 Belkin Wemo",
+      "uk": "Адаптер ioBroker Homebridge для Belkin Wemo"
     },
     "authors": [
       "bluefox <dogafox@gmail.com>"
@@ -137,11 +139,18 @@
       }
     ],
     "tier": 2,
-    "connectionType": "cloud",
+    "connectionType": "local",
     "dataSource": "push",
     "adminUI": {
-      "config": "materialize"
-    }
+      "config": "json"
+    },
+    "compact": false,
+    "stopTimeout": 5000,
+    "globalDependencies": [
+      {
+        "admin": ">=7.6.17"
+      }
+    ]
   },
   "native": {
     "ignoreInfoAccessoryServices": true,
@@ -152,9 +161,9 @@
         {
           "platform": "Wemo",
           "name": "WeMo Platform",
+          "mode": "auto",
           "wemoClient": {
-            "port": 1234,
-            "listen_interface": "wlan0"
+            "port": 0
           }
         }
       ]
