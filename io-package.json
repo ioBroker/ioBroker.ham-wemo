@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "ham-wemo",
-    "version": "3.0.2",
+    "version": "4.0.0",
     "news": {
+      "4.0.0": {
+        "en": "BREAKING: Node.js 22 (>= 22.20), 24 or 26 is required, also js-controller >= 6.0.11 and Admin >= 7.6.17\nBREAKING: Homebridge 2 (adapter ham 6) and homebridge-wemo 7 are used. The plugin has the new npm name @homebridge-plugins/homebridge-wemo.\nThe settings dialog uses JsonConfig and shows the settings that the plugin supports. Settings for motion timeout, discovery, manual and ignored devices had no effect since version 3.0.0. Please enter such devices again in the new table, the serial number is required.\nFixed: new instances work on systems without the network interface `wlan0`\nAdded the Ukrainian translation",
+        "de": "AKTUELL: Node.js 22 (>= 22.20), 24 oder 26 ist nötig, auch js-controller >= 6.0.11 und Admin >= 7.6.17\nAKTUELL: Homebridge 2 (Adapter Ham 6) und Homebridge-Wemo 7 werden benutzt. Das Plugin heißt neu npm @homebridge -plugins/homebridge-wemo.\nDer Einstellungsdialog nutzt JsonConfig und zeigt die vom Plugin unterstützten. Einstellungen für Motion Timeout, Discovery, Manuell und Ignorierte Geräte waren seit Version 3.0.0 unwirksam. Bitte geben Sie diese Geräte erneut in die neue Tabelle ein.\nBehoben: Neue Instanzen funktionieren auf Systemen ohne WLAN 0\nUkrainische Übersetzung hinzugefügt",
+        "ru": "ВАЖНО! Требуется файл Node.js 22 (>= 22.20), 24 или 26, а также js-контроллер >= 6.0.11 и администратор >= 7.6.17\nВНИМАНИЕ! Используются Homebridge 2 (адаптер ham 6) и homebridge-wemo 7. Плагин получил новое имя в стиле npm @homebridge -plugins/homebridge-wemo.\nВ диалоговом окне настроек используется JSONConfig и отображаются настройки, поддерживаемые плагином. Настройки тайм-аута движения, обнаружения, ручных и игнорируемых устройств не действовали с версии 3.0.0. Пожалуйста, снова введите такие устройства в новую таблицу, серийный номер обязателен.\nИсправлено: новые экземпляры работают в системах без сетевого интерфейса `wlan0`\nДобавлен украинский перевод",
+        "pt": "BREAKING: Node.js 22 (>= 22.20), 24 ou 26, também js-controller >= 6.0.11 e Admin >= 7.6.17\nAVISO: Homebridge 2 (adaptador ham 6) e homebridge-wemo 7 são usados. O novo nome npm é @homebridge -plugins/homebridge-wemo.\nA caixa de diálogo usa JSONConfig e mostra as configurações suportadas pelo plugin. Os ajustes de tempo limite, detecção, manuais e ignorados não surtiam efeito desde a versão 3.0.0. Insira esses dispositivos na nova tabela, o número de série é exigido.\nFixo: novas instâncias funcionam em sistemas sem a interface `wlan0`\nAdiantou a tradução ucraniana",
+        "nl": "BREAKING: Node.js 22 (>= 22,20), 24 of 26 is vereist, ook js-controller >= 6.0.11 en Admin >= 7.6.17\nBREAKING: Homebridge 2 (adapterham 6) en homebridge-wemo 7 worden gebruikt. De plug-in heeft de nieuwe npm-naam @homebridge -plugins/homebridge-wemo.\nDe instellingendialoog maakt gebruik van JSONConfig en toont de instellingen die de plug-in ondersteunt. Instellingen voor bewegingstime-out, detectie, handmatige en genegeerde apparaten hadden geen effect sinds versie 3.0.0. Voer dergelijke apparaten opnieuw in de nieuwe tabel in; het serienummer is vereist.\nOpgelost: nieuwe exemplaren werken op systemen zonder de netwerkinterface `wlan0`\nDe Oekraïense vertaling toegevoegd",
+        "fr": "BREAKING : Node.js 22 (>= 22,20), 24 ou 26 est requis, ainsi que js-controller >= 6.0.11 et Admin >= 7.6.17\nRUPTURE : Homebridge 2 (adaptateur Ham 6) et Homebridge-Wemo 7 sont utilisés. Le plugin a le nouveau nom npm @homebridge -plugins/homebridge-wemo.\nLa boîte de dialogue utilise JSONConfig et affiche les paramètres pris en charge par le plugin. Les réglages Motion Timeout, Discovery, Manual et Ignored Devices n'ont eu aucun effet depuis la version 3.0.0. Entrez à nouveau ces appareils dans le nouveau tableau, le numéro de série est requis.\nCorrigé : les nouvelles instances fonctionnaient sans interface réseau « wlan0 »\nAjout de la traduction en ukrainien",
+        "it": "ULTIMAMENTE: Node.js 22 (22.20), 24 o 26 è richiesto, anche js-controller >= 6.0.11 e Admin >= 7.6.17\nULTIMA NOVITÀ: Si usano Homebridge 2 (adapter ham 6) e homebridge-wemo 7. Il plugin ha il nuovo npm @homebridge -plugins/homebridge-wemo.\nLa finestra di dialogo usa JsonConfig e mostra le impostazioni supportate dal plugin. Le impostazioni per i dispositivi Motion Timeout, Discovery, Manual e Ignorati non erano valide dalla 3.0.0. Inserisca di nuovo tali dispositivi nella nuova tabella. Il numero di serie è\nRisolto: le nuove istanze funzionano su sistemi senza `wlan0`\nAggiunta la traduzione ucraina",
+        "es": "ÚLTIMA HORA: Node.js 22 (>= 22,20), se necesitan 24 o 26, también js-controller >= 6.0.11 y Admin >= 7.6.17\nÚLTIMA HORA: Se utilizan Homebridge 2 (adaptador ham 6) y Homebridge-wemo 7. El plugin tiene el nuevo nombre npm @homebridge -plugins/homebridge-wemo.\nEl cuadro de diálogo de ajustes usa JsonConfig y muestra los ajustes que admite el plugin. Los ajustes de movimiento, detección, manual e ignorado no han tenido efecto desde la versión 3.0.0. Vuelva a introducir esos dispositivos en la nueva tabla, necesita el número de serie.\nCorregido: las nuevas instancias funcionan en sistemas sin la interfaz de red `wlan0`\nAñadió la traducción al ucraniano",
+        "pl": "BREAKING: Node.js 22 (>= 22.20), 24 lub 26 jest wymagany, także js-controller >= 6.0.11 i Admin >= 7.6.17\nPRZERWANIE: Używane są Homebridge 2 (adapter szynka 6) i homebridge-wemo 7. Wtyczka ma nową nazwę npm @homebridge -plugins/homebridge-wemo.\nOkno dialogowe ustawień używa JSONConfig i pokazuje ustawienia obsługiwane przez wtyczkę. Ustawienia limitu czasu ruchu, wykrywania, ręcznego i ignorowanych urządzeń nie miały wpływu od wersji 3.0.0. Wprowadź takie urządzenia ponownie w nowej tabeli, wymagany jest numer seryjny.\nNaprawiono: nowe instancje działają na systemach bez interfejsu sieciowego `wlan0`\nDodano tłumaczenie ukraińskie",
+        "uk": "ПОРУШЕННЯ: Node.js 22 (> = 22.20), 24 або 26 обов'язковий, також js-контролер> = 6.0.11 та Адміністратор > = 7.6.17\nПОЛОМКА: Використовуються Homebridge 2 (адаптер хім 6) та хоумбридж-wemo 7. Плагін має нове ім'я npm @homebridge -plugins/homebridge-wemo.\nДіалогове вікно налаштувань використовує JSONConfig і показує параметри, які підтримує плагін. Налаштування тайм-ауту руху, виявлення, ручних та ігнорованих пристроїв не мали ефекту з версії 3.0.0. Будь ласка, введіть такі пристрої ще раз в нову таблицю, серійний номер обов'язковий.\nВиправлено: нові екземпляри працюють на системах без мережевого інтерфейсу `wlan0`\nДодано український переклад",
+        "zh-cn": "中断：Node.js 22 (>= 22.20)、24 或 26 是必填项，还有 js-controller >= 6.0.11 和管理员 >= 7.6.17\nBREAKING：使用了 Homebridge 2（适配器 ham 6）和 homebridge-wemo 7。该插件有新的 npm 名称 @homebridge-plugins/homebridge-wemo。\n设置对话框使用 JsonConfig 并显示该插件支持的设置。自版本 3.0.0 以来，运动超时、发现、手动和忽略设备的设置没有任何效果。请在新表中再次输入此类设备，序列号为必填项。\n修复：新实例可以在没有网络接口 `wlan0` 的系统上运行\n添加了乌克兰语翻译"
+      },
       "3.0.2": {
         "en": "update to latest ham version",
         "de": "aktualisierung der neuesten ham-version",
@@ -74,18 +87,6 @@
         "es": "ROMPIENDO: Nodejs 10.17.0+ necesario como versión mínima\nVersión de Homebridge y dependencias actualizadas",
         "pl": "PRZEŁOM: Nodejs 10.17.0+ potrzebny jako wersja minimalna\nZaktualizowano wersję i zależności homebridge",
         "zh-cn": "BREAKING：最低版本需要Nodejs 10.17.0+\nhomebridge版本和依赖项已更新"
-      },
-      "1.0.1": {
-        "en": "homebridge version updated",
-        "de": "Homebridge-Version aktualisiert",
-        "ru": "обновлена версия homebridge",
-        "pt": "versão homebridge atualizada",
-        "nl": "Homebridge-versie bijgewerkt",
-        "fr": "version de homebridge mise à jour",
-        "it": "versione di homebridge aggiornata",
-        "es": "versión homebridge actualizada",
-        "pl": "zaktualizowana wersja homebridge",
-        "zh-cn": "homebridge版本更新"
       }
     },
     "titleLang": {
