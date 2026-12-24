@@ -1,7 +1,10 @@
-/.idea
-/package-lock.json
-/node_modules
-flat.txt
+.idea
+.DS_Store
+node_modules
 
-#ignore .commitinfo created by ioBroker release script
+# ioBroker dev-server
+.dev-server/
+
+# ioBroker release script
 .commitinfo
+.commitmessage
