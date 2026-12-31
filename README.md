@@ -21,6 +21,9 @@ Read more about it here https://www.npmjs.com/package/@homebridge-plugins/homebr
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+- (@Apollon77) Revised the texts of the settings dialog, and replaced the translations in all languages with reviewed translations
+
 ### 4.0.0 (2026-12-24)
 - (@Apollon77) BREAKING: Node.js 22 (>= 22.20), 24 or 26 is required, also js-controller >= 6.0.11 and Admin >= 7.6.17
 - (@Apollon77) BREAKING: Homebridge 2 (adapter ham 6) and homebridge-wemo 7 are used. The plugin has the new npm name @homebridge-plugins/homebridge-wemo.
