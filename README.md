@@ -47,7 +47,7 @@ Read more about it here https://www.npmjs.com/package/@homebridge-plugins/homebr
 ## License
 The MIT License (MIT)
 
-Copyright (c) 2018-2026 bluefox <dogafox@gmail.com>
+Copyright (c) 2018-2027 bluefox <dogafox@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
