@@ -36,10 +36,10 @@ Read more about it here https://www.npmjs.com/package/@homebridge-plugins/homebr
 
 ### 3.0.0 (2022-06-28)
 * Important: Requires at least a current Node.js 14 or 16
-* (Apollon77) wemo plugin changed to "homebridge-wemo" and homebridge updated - check wem plugin changelog!
+* (Apollon77) wemo plugin changed to "homebridge-wemo" and homebridge updated - check the Wemo plugin changelog!
 
 ### 2.0.0 (2021-05-08)
-* (Apollon77) wemo plugin and homebridge updated - check wem plugin changelog!
+* (Apollon77) wemo plugin and homebridge updated - check the Wemo plugin changelog!
 * (Apollon77) optimize for js-controller 3.3
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
