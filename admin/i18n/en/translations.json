@@ -1,9 +1,9 @@
 {
     "devices": "Devices",
-    "devices help": "Only needed for devices that are not found, or that should be ignored. The serial number is required.",
+    "devices help": "Needed for devices that are not found (enter the IP address) or that should be ignored. With \"Only devices in the list\" and \"Only devices in the list with an IP address\", all devices must be listed. The serial number is required.",
     "disableUPNP": "Do not use messages of the devices (UPnP), only poll them",
     "discoveryInterval": "Discovery interval (s)",
-    "hideConnectionErrors": "Do not log connection errors",
+    "hideConnectionErrors": "Do not log connection errors of the device discovery",
     "ignoreDevice": "Ignore",
     "label": "Description",
     "listen_interface": "Network interface",
@@ -13,7 +13,7 @@
     "mode auto": "All devices found and devices with an IP address",
     "mode manual": "Only devices in the list with an IP address",
     "mode semi": "Only devices in the list",
-    "pollingInterval": "Polling interval (s)",
+    "pollingInterval": "Polling interval without UPnP (s)",
     "port": "Port",
     "port help": "Port that receives messages of the devices. 0: a free port is selected.",
     "serialNumber": "Serial number"
