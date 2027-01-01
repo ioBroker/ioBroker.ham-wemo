@@ -4,7 +4,7 @@
     "disableUPNP": "Non usare i messaggi dei dispositivi (UPnP), solo interrogarli",
     "discoveryInterval": "Intervallo di ricerca (s)",
     "hideConnectionErrors": "Non registrare nel log gli errori di connessione della ricerca dei dispositivi",
-    "ignoreDevice": "Ignorare",
+    "ignoreDevice": "Ignora",
     "label": "Descrizione",
     "listen_interface": "Interfaccia di rete",
     "listen_interface help": "Nome dell'interfaccia che riceve i messaggi dei dispositivi, ad es. eth0. Vuoto: tutte le interfacce.",
